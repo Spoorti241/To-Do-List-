@@ -1,0 +1,186 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f1ea;
+
+  display: flex;
+  justify-content: center;
+
+  padding: 40px;
+}
+
+
+/* Main app */
+
+.app {
+  width: 100%;
+  max-width: 500px;
+}
+
+
+/* Header */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  margin: 0;
+}
+
+
+/* Dark mode button */
+
+.btn {
+  padding: 5px 10px;
+  font-size: 18px;
+}
+
+
+/* Add task section */
+
+.add-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+
+input {
+  padding: 10px;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+
+#taskInput {
+  flex: 1;
+}
+
+
+#addBtn {
+  background: #c1561f;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 15px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+
+#addBtn:hover {
+  background: #a94718;
+}
+
+
+/* Filter buttons */
+
+.filters {
+  margin-top: 15px;
+
+  display: flex;
+
+  gap: 10px;
+}
+
+
+.filter-btn {
+  flex: 1;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  border: 1px solid #ccc;
+
+  background: #eee;
+
+  text-transform: uppercase;
+
+  cursor: pointer;
+}
+
+
+.filter-btn.active {
+  background: #f1d9c8;
+
+  border: 1px solid #c1561f;
+}
+
+
+/* Counter */
+
+.counter {
+  margin-top: 15px;
+
+  color: #777;
+
+  font-size: 14px;
+}
+
+
+/* Task list */
+
+ul {
+  padding: 0;
+
+  list-style: none;
+}
+
+
+/* Individual task */
+
+li {
+  margin-top: 10px;
+
+  padding: 10px;
+
+  background: white;
+
+  border-radius: 8px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+
+/* Task buttons */
+
+li button {
+  margin-left: 5px;
+
+  cursor: pointer;
+}
+
+
+/* No task message */
+
+.no-task {
+  margin-top: 10px;
+
+  color: gray;
+
+  text-align: center;
+}
+
+
+/* Empty message */
+
+.empty {
+  text-align: center;
+
+  margin-top: 40px;
+
+  color: #8a8378;
+}

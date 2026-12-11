@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>To-Do List</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Header -->
+    <header>
+      <div>
+        <h1>To-Do</h1>
+        <div class="sub" id="dateLabel"></div>
+      </div>
+
+      <button class="btn" id="Btn" title="Toggle dark mode">
+        🌙
+      </button>
+    </header>
+
+
+    <!-- Add Task -->
+    <div class="add-row">
+
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="What needs doing?"
+        maxlength="120"
+      >
+
+      <input
+        type="date"
+        id="dateInput"
+      >
+
+      <button id="addBtn">
+        Add
+      </button>
+
+    </div>
+
+
+    <!-- Filters -->
+    <div class="filters">
+
+      <button
+        class="filter-btn active"
+        data-filter="all">
+        All
+      </button>
+
+      <button
+        class="filter-btn"
+        data-filter="pending">
+        Pending
+      </button>
+
+      <button
+        class="filter-btn"
+        data-filter="completed">
+        Completed
+      </button>
+
+    </div>
+
+
+    <!-- Counter -->
+    <div class="counter" id="counter"></div>
+
+
+    <!-- Task List -->
+    <ul id="list"></ul>
+
+  </div>
+
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>
